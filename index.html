@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Juan Diego Guzmán Guzmán · CV y portafolio</title>
   <meta name="description" content="CV digital y portafolio de Juan Diego Guzmán Guzmán, estudiante de Ingeniería en Sistemas Computacionales en el TecNM Campus Morelia con enfoque en Ciberseguridad, Redes (CCNA) y Desarrollo Web Full-Stack.">
+  <meta property="og:title" content="Juan Diego Guzmán Guzmán · CV y portafolio">
+  <meta property="og:description" content="Estudiante de Ingeniería en Sistemas Computacionales en el TecNM Campus Morelia con enfoque en Ciberseguridad, Redes (CCNA) y Desarrollo Web Full-Stack.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/foto-cv.jpeg">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -68,6 +73,13 @@
             Combino el diseño y construcción de aplicaciones web modernas, APIs REST y bases de datos relacionales con prácticas de direccionamiento, administración de servidores y seguridad de la información.
           </p>
           <p class="hero-cta-text">Explora mi perfil para conocer mi formación, habilidades técnicas y proyectos.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="portafolio.html">Ver portafolio <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <button type="button" class="btn btn--ghost" data-print-cv>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+              Imprimir / Guardar PDF
+            </button>
+          </div>
           <p class="hero-areas">Áreas de enfoque:</p>
           <ul class="chips hero-chips" aria-label="Áreas de enfoque">
             <li>Ciberseguridad</li>
@@ -97,7 +109,13 @@
           </div>
 
         <div class="contact-links">
-          <p class="contact-label">Escríbeme a</p>
+          <div class="contact-label-row">
+            <p class="contact-label">Escríbeme a</p>
+            <button type="button" class="btn-copy" data-copy-email="l24120358@morelia.tecnm.mx" aria-live="polite">
+              <svg class="ico ico--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span>Copiar correo</span>
+            </button>
+          </div>
           <a class="contact-mail" href="mailto:l24120358@morelia.tecnm.mx">
             <span>l24120358@morelia.tecnm.mx</span>
             <svg class="ico"><use href="#i-arrow"/></svg>
@@ -120,5 +138,6 @@
     </div>
   </footer>
 
+  <script src="main.js" defer></script>
 </body>
 </html>

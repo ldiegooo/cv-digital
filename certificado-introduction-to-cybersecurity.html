@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Certificado · Introduction to Cybersecurity</title>
   <meta name="description" content="Certificado de Introduction To Cybersecurity emitido por Cisco Networking Academy.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -76,7 +77,13 @@
         </div>
 
         <div class="contact-links">
-          <p class="contact-label">Escríbeme a</p>
+          <div class="contact-label-row">
+            <p class="contact-label">Escríbeme a</p>
+            <button type="button" class="btn-copy" data-copy-email="l24120358@morelia.tecnm.mx" aria-live="polite">
+              <svg class="ico ico--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span>Copiar correo</span>
+            </button>
+          </div>
           <a class="contact-mail" href="mailto:l24120358@morelia.tecnm.mx">
             <span>l24120358@morelia.tecnm.mx</span>
             <svg class="ico"><use href="#i-arrow"/></svg>
@@ -99,5 +106,6 @@
     </div>
   </footer>
 
+  <script src="main.js" defer></script>
 </body>
 </html>
